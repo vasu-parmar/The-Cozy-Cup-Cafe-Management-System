@@ -51,7 +51,7 @@
                         </td>
                         <td>
                             <asp:RequiredFieldValidator ID="RequiredFieldValidator1" runat="server" 
-                                ControlToValidate="txtnewpass" ErrorMessage="??" ForeColor="Black" 
+                                ControlToValidate="txtnewpass" ErrorMessage="New password is required" ForeColor="Black"
                                 SetFocusOnError="True"></asp:RequiredFieldValidator>
                         </td>
                     </tr>
@@ -64,7 +64,7 @@
                         </td>
                         <td>
                             <asp:CompareValidator ID="CompareValidator1" runat="server" 
-                                ControlToCompare="txtcpass" ControlToValidate="txtnewpass" ErrorMessage="??" 
+                                ControlToCompare="txtcpass" ControlToValidate="txtnewpass" ErrorMessage="Password confirmation is required"
                                 ForeColor="Black" SetFocusOnError="True"></asp:CompareValidator>
                         </td>
                     </tr>

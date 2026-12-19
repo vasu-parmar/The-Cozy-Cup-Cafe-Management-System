@@ -79,7 +79,7 @@
                                <asp:TextBox ID="txtfname" runat="server" CssClass="txt" 
                                    ontextchanged="txtfname_TextChanged"></asp:TextBox>
                                <asp:RequiredFieldValidator ID="RequiredFieldValidator1" runat="server" 
-                                   ControlToValidate="txtfname" ErrorMessage="??" ForeColor="Black" 
+                                   ControlToValidate="txtfname" ErrorMessage="First name is required" ForeColor="Black"
                                    SetFocusOnError="True"></asp:RequiredFieldValidator>
                            </td>
                            <td>
@@ -96,7 +96,7 @@
                            <td>
                                <asp:TextBox ID="txtlname" runat="server" CssClass="txt"></asp:TextBox>
                                <asp:RequiredFieldValidator ID="RequiredFieldValidator2" runat="server" 
-                                   ControlToValidate="txtlname" ErrorMessage="??" ForeColor="Black" 
+                                   ControlToValidate="txtlname" ErrorMessage="Last name is required" ForeColor="Black"
                                    SetFocusOnError="True"></asp:RequiredFieldValidator>
                            </td>
                            <td>
@@ -113,10 +113,10 @@
                            <td>
                                <asp:TextBox ID="txtmobile" runat="server" CssClass="txt"></asp:TextBox>
                                <asp:RequiredFieldValidator ID="RequiredFieldValidator3" runat="server" 
-                                   ControlToValidate="txtmobile" ErrorMessage="??" ForeColor="Yellow" 
+                                   ControlToValidate="txtmobile" ErrorMessage="Mobile number is required" ForeColor="Yellow"
                                    SetFocusOnError="True"></asp:RequiredFieldValidator>
                                <asp:RangeValidator ID="RangeValidator1" runat="server" 
-                                   ControlToValidate="txtmobile" ErrorMessage="invalid mobile" ForeColor="Yellow" 
+                                   ControlToValidate="txtmobile" ErrorMessage="Invalid mobile number" ForeColor="Yellow"
                                    MaximumValue="9999999999" MinimumValue="1000000000" SetFocusOnError="True" 
                                    Type="Double"></asp:RangeValidator>
                            </td>
@@ -166,7 +166,7 @@
                                <asp:TextBox ID="txtcity" runat="server" CssClass="txt" 
                                    ontextchanged="TextBox5_TextChanged"></asp:TextBox>
                                <asp:RequiredFieldValidator ID="RequiredFieldValidator5" runat="server" 
-                                   ControlToValidate="txtcity" ErrorMessage="??" ForeColor="Yellow" 
+                                   ControlToValidate="txtcity" ErrorMessage="City is required" ForeColor="Yellow"
                                    SetFocusOnError="True"></asp:RequiredFieldValidator>
                            </td>
                            <td>
@@ -183,10 +183,10 @@
                            <td>
                                <asp:TextBox ID="txtpincode" runat="server" CssClass="txt"></asp:TextBox>
                                <asp:RequiredFieldValidator ID="RequiredFieldValidator6" runat="server" 
-                                   ControlToValidate="txtpincode" ErrorMessage="??" ForeColor="Yellow" 
+                                   ControlToValidate="txtpincode" ErrorMessage="Pincode is required" ForeColor="Yellow"
                                    SetFocusOnError="True"></asp:RequiredFieldValidator>
                                <asp:RangeValidator ID="RangeValidator2" runat="server" 
-                                   ControlToValidate="txtpincode" ErrorMessage="invalid pincode" 
+                                   ControlToValidate="txtpincode" ErrorMessage="Invalid pincode"
                                    ForeColor="Yellow" MaximumValue="999999" MinimumValue="100000" 
                                    SetFocusOnError="True" Type="Double"></asp:RangeValidator>
                            </td>
@@ -216,10 +216,10 @@
                            <td>
                                <asp:TextBox ID="txtemail" runat="server" CssClass="txt"></asp:TextBox>
                                <asp:RequiredFieldValidator ID="RequiredFieldValidator4" runat="server" 
-                                   ControlToValidate="txtemail" ErrorMessage="??" ForeColor="Yellow" 
+                                   ControlToValidate="txtemail" ErrorMessage="Email is required" ForeColor="Yellow"
                                    SetFocusOnError="True"></asp:RequiredFieldValidator>
                                <asp:RegularExpressionValidator ID="RegularExpressionValidator1" runat="server" 
-                                   ControlToValidate="txtemail" ErrorMessage="invalid email" ForeColor="Yellow" 
+                                   ControlToValidate="txtemail" ErrorMessage="Invalid email address" ForeColor="Yellow"
                                    SetFocusOnError="True" 
                                    ValidationExpression="\w+([-+.']\w+)*@\w+([-.]\w+)*\.\w+([-.]\w+)*"></asp:RegularExpressionValidator>
                            </td>
@@ -238,7 +238,7 @@
                                <asp:TextBox ID="txtpass" runat="server" CssClass="txt" 
                                    ontextchanged="txtconfirmpass_TextChanged" TextMode="Password"></asp:TextBox>
                                <asp:RequiredFieldValidator ID="RequiredFieldValidator7" runat="server" 
-                                   ControlToValidate="txtpass" ErrorMessage="??" ForeColor="Yellow" 
+                                   ControlToValidate="txtpass" ErrorMessage="Password is required" ForeColor="Yellow"
                                    SetFocusOnError="True"></asp:RequiredFieldValidator>
                            </td>
                            <td>
@@ -257,7 +257,7 @@
                                    ontextchanged="txtconfirmpass_TextChanged" TextMode="Password"></asp:TextBox>
                                <asp:CompareValidator ID="CompareValidator1" runat="server" 
                                    ControlToCompare="txtpass" ControlToValidate="txtconfirmpass" 
-                                   ErrorMessage="not same" ForeColor="Yellow"></asp:CompareValidator>
+                                   ErrorMessage="Passwords do not match" ForeColor="Yellow"></asp:CompareValidator>
                            </td>
                            <td>
                                &nbsp;</td>
@@ -302,7 +302,7 @@
                                &nbsp;</td>
                            <td style="color: #FFFF66">
                                <br />
-                               Already Register, please login
+                               Already registered? Please log in
                                <asp:LinkButton ID="LinkButton1" runat="server" CausesValidation="False" 
                                    Font-Strikeout="False" Font-Underline="True" ForeColor="Yellow" 
                                    PostBackUrl="~/Login.aspx">HERE</asp:LinkButton>

@@ -61,7 +61,7 @@
                            </td>
                            <td>
                                <asp:RequiredFieldValidator ID="RequiredFieldValidator1" runat="server" 
-                                   ControlToValidate="txtusername" ErrorMessage="??" ForeColor="Black" 
+                                   ControlToValidate="txtusername" ErrorMessage="Username is required" ForeColor="Black"
                                    SetFocusOnError="True"></asp:RequiredFieldValidator>
                            </td>
                            <td>
@@ -78,7 +78,7 @@
                            </td>
                            <td>
                                <asp:RequiredFieldValidator ID="RequiredFieldValidator2" runat="server" 
-                                   ControlToValidate="txtmobile" ErrorMessage="??" ForeColor="Black" 
+                                   ControlToValidate="txtmobile" ErrorMessage="Mobile number is required" ForeColor="Black"
                                    SetFocusOnError="True"></asp:RequiredFieldValidator>
                            </td>
                            <td>

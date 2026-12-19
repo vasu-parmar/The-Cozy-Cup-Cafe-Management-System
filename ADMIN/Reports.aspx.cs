@@ -37,7 +37,7 @@ public partial class ADMIN_Reports : System.Web.UI.Page
             ODT = OAdapter.Select_By_email(drpemail.SelectedItem.Text);
             GridView1.DataSource = ODT;
             GridView1.DataBind();
-            lbl.Text = "Total Record = " + GridView1.Rows.Count.ToString();
+            lbl.Text = "Total records: " + GridView1.Rows.Count.ToString();
         }
     }
 }

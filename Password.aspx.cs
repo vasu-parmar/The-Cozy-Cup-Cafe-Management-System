@@ -17,6 +17,6 @@ public partial class Member_Password : System.Web.UI.Page
     protected void Button1_Click(object sender, EventArgs e)
     {
         UAdapter.USERMST_UPDATE_PASSWORD(Convert.ToInt32(Session["uid"].ToString()), txtnewpass.Text);
-        lbl.Text = "Password Changed";
+        lbl.Text = "Password changed";
     }
 }

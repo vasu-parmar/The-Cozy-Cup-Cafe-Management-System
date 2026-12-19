@@ -15,7 +15,7 @@ public partial class ADMIN_Login : System.Web.UI.Page
     {
         if (txtname.Text == "")
         {
-            lbl.Text = "Enter name";
+            lbl.Text = "Enter username";
         }
         else if (txtpass.Text == "")
         {

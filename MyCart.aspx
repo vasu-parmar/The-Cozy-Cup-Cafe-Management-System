@@ -88,7 +88,7 @@
                             &nbsp;</td>
             <td class="style4">
                             <asp:Button ID="Button1" runat="server" PostBackUrl="~/Home.aspx" 
-                                Text="Continew Shopping" onclick="Button1_Click" />
+                                Text="Continue Shopping" onclick="Button1_Click" />
 &nbsp;<asp:Button ID="btnchckout" runat="server" Text="CheckOut" onclick="btnchckout_Click" />
             </td>
             <td>

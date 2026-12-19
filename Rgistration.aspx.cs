@@ -19,7 +19,7 @@ public partial class Rgistration : System.Web.UI.Page
         UDT = UAdapter.select_email(txtemail.Text);
         if (UDT.Rows.Count > 0)
         {
-            lblmsg.Text = "Email alredy exist";
+            lblmsg.Text = "Email already exists";
         }
         else
         {
@@ -27,15 +27,15 @@ public partial class Rgistration : System.Web.UI.Page
             string gnd = "";
             if (rdofemale.Checked == true)
             {
-                gnd = "Male";
+                gnd = "Female";
             }
             else
             {
-                gnd = "Female";
+                gnd = "Male";
             }
             UAdapter.Insert(txtfname.Text, txtlname.Text, txtmobile.Text, gnd, txtadd.Text, txtcity.Text, txtpincode.Text, txtemail.Text, txtpass.Text);
-            lblmsg.Text = "Registration Successfully";
-            if (lblmsg.Text == "Registration Successfully")
+            lblmsg.Text = "Registration successful";
+            if (lblmsg.Text == "Registration successful")
             {
                 txtfname.Text = "";
                 txtlname.Text = "";

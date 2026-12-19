@@ -44,7 +44,7 @@ public partial class ADMIN_Payment : System.Web.UI.Page
             gvgrid.DataBind();
 
             
-            lbl.Text = "Total Record = " + gvgrid.Rows.Count.ToString();
+            lbl.Text = "Total records: " + gvgrid.Rows.Count.ToString();
         }
     }
     protected void gvgrid_SelectedIndexChanged(object sender, EventArgs e)

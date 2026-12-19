@@ -156,7 +156,7 @@
                                                     <tr>
                                                         <td>
                                                             <asp:Button ID="btnpayoffline" runat="server" CssClass="btn" 
-                                                                onclick="btnpayoffline_Click" Text="PayNow" />
+                                                                onclick="btnpayoffline_Click" Text="Pay Now" />
                                                         </td>
                                                     </tr>
                                                     <tr>

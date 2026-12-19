@@ -70,7 +70,7 @@ public partial class ADMIN_ViewProduct : System.Web.UI.Page
             GridView1.EditIndex = -1;
             BindGrid();
 
-            Response.Write("<script>alert('Product Update Thai Gyi!');</script>");
+            Response.Write("<script>alert('Product updated successfully!');</script>");
         }
         catch (Exception ex)
         {
@@ -91,7 +91,7 @@ public partial class ADMIN_ViewProduct : System.Web.UI.Page
             con.Close();
 
             BindGrid();
-            Response.Write("<script>alert('Product Delete Thai Gyi!');</script>");
+            Response.Write("<script>alert('Product deleted successfully!');</script>");
         }
         catch (Exception ex)
         {

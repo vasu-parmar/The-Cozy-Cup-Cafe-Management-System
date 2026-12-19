@@ -26,7 +26,7 @@ public partial class Fpassword : System.Web.UI.Page
         else
         {
 
-            lblmsg.Text = "Invalid name or mobile";
+            lblmsg.Text = "Invalid name or mobile number";
         }
     }
 }
